@@ -1,0 +1,12 @@
+- Handshake ready-valid (4-phase handshake) req/ack
+	- Practicar haciendo pipelines con esa interfaz
+	- Maña de cómo diseñar
+	- La gente suele complicar logica de reloj cruzado
+- Single and Dual clock FIFO
+- UPF y diseño de power intent
+- Reset Domain Crossing and Clock Domain Crossing
+- EDA playground (VCS)
+- http://www.sunburst-design.com/papers/CummingsSNUG2008Boston_CDC.pdf
+- http://www.sunburst-design.com/papers/
+- Capa de transacciones/capa de transporte de PCIe (TLP)
+- 
